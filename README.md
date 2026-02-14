@@ -6,7 +6,7 @@ This project is a simple interest calculator implemented as a Bash script. It ca
 ## Project Details
 - **Author**: motolomibay
 - **Purpose**: Educational project for IBM Git and GitHub course
-- **Language**: Bash
+- **Language**: Bash (Shell Script)
 - **License**: Apache 2.0
 
 ## Usage
